@@ -215,40 +215,16 @@ export default function Home() {
                   {project.stack.map((item) => <span key={item}>{item}</span>)}
                 </div>
                 <small>{project.impact}</small>
-                {project.id === "juanflix" && (
+                {project.liveUrl && (
                   <a
                     className="textLink"
                     style={{ alignSelf: "flex-start", marginTop: "18px" }}
-                    href="https://play.google.com/store/apps/details?id=com.fdcp.juanflix"
+                    href={project.liveUrl}
                     target="_blank"
                     rel="noreferrer"
-                    aria-label="View JuanFlix on Google Play"
+                    aria-label={`${project.linkLabel ?? "VIEW LIVE DEMO"}: ${project.title}`}
                   >
-                    VIEW ON GOOGLE PLAY <span>↗</span>
-                  </a>
-                )}
-                {project.id === "altras" && (
-                  <a
-                    className="textLink"
-                    style={{ alignSelf: "flex-start", marginTop: "18px" }}
-                    href="https://altras-demo.vercel.app/"
-                    target="_blank"
-                    rel="noreferrer"
-                    aria-label="Open the ALTRAS live demo"
-                  >
-                    VIEW LIVE DEMO <span>↗</span>
-                  </a>
-                )}
-                {project.id === "common-canvas" && (
-                  <a
-                    className="textLink"
-                    style={{ alignSelf: "flex-start", marginTop: "18px" }}
-                    href="https://live-cursor-drawing.vercel.app/"
-                    target="_blank"
-                    rel="noreferrer"
-                    aria-label="Open the Common Canvas live demo"
-                  >
-                    VIEW LIVE DEMO <span>↗</span>
+                    {project.linkLabel ?? "VIEW LIVE DEMO"} <span>↗</span>
                   </a>
                 )}
               </article>

@@ -1,9 +1,24 @@
-import React from 'react';
-import { render, screen } from '@testing-library/react';
-import App from './App';
+import React from "react";
+import { render, screen } from "@testing-library/react";
+import App from "./App";
 
-test('renders learn react link', () => {
+beforeAll(() => {
+  window.IntersectionObserver = class IntersectionObserver {
+    disconnect() {}
+    observe() {}
+    takeRecords(): IntersectionObserverEntry[] { return []; }
+    unobserve() {}
+    readonly root = null;
+    readonly rootMargin = "";
+    readonly thresholds = [];
+  };
+});
+
+test("uses the configured development project URL and label", () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+
+  expect(screen.getByRole("link", { name: /view live demo: altras/i })).toHaveAttribute(
+    "href",
+    "https://altras.vercel.app/",
+  );
 });
