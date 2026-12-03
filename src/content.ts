@@ -250,6 +250,18 @@ export const defaultPortfolioContent: PortfolioContent = {
       order: 4,
     },
     {
+      id: "fdcp-document-tracker",
+      type: "Internal document routing system",
+      title: "FDCP Document Tracking System",
+      organization: "Film Development Council of the Philippines",
+      description:
+        "Built an internal web app for routing documents across FDCP divisions. Staff can see who is handling a document, acknowledge receipt, or return it for revision. Each document keeps a permanent tracking number, version history, and a record of its handoffs.",
+      stack: ["Laravel", "Livewire", "Tailwind CSS", "MySQL", "FDCP SSO"],
+      impact: "CROSS-DIVISION ROUTING / DOCUMENT VERSION HISTORY / AUDIT TRAIL",
+      visible: true,
+      order: 5,
+    },
+    {
       id: "rfid-attendance",
       type: "Real-time web system",
       title: "RFID Attendance Platform",
@@ -259,7 +271,7 @@ export const defaultPortfolioContent: PortfolioContent = {
       stack: ["Laravel", "MariaDB", "REST APIs", "SMS integration"],
       impact: "RFID ATTENDANCE / AUTOMATED SMS ALERTS",
       visible: true,
-      order: 5,
+      order: 6,
     },
   ],
 };
