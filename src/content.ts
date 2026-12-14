@@ -95,6 +95,8 @@ export const defaultPortfolioContent: PortfolioContent = {
   developmentServices: [
     "React Native & Expo",
     "React & TypeScript",
+    "Next.js (Foundational)",
+    "Framer",
     "Laravel & REST APIs",
     "Supabase / PostgreSQL / RLS",
     "Firebase & Native Integrations",
